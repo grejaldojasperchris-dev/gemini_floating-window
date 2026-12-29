@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.mediafire.com/file/9q3655hp35m5ahg/app-debug.apk/file",
+      "permanent": false
+    }
+  ]
+}
